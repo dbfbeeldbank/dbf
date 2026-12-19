@@ -1,6 +1,6 @@
 # DBF Huisstijlgids — één bron voor HTML, PDF, PowerPoint en Word
 
-> Eén gids voor HTML, PDF, PowerPoint en Word. Stand: 13 november 2026, zesde versie (logo zonder tagline in alle uitingen, §1.2; raster met fade op koningsblauw voor het HTML-titelblok, openingsdia, scheidingsdia en omslag, §1.6 en B.9; daarvoor 4 november: tegels en fotolijstjes, §1.8; geen vervaagde schaduw in print en PDF, §2.8) — **concept, bevroren voor toetsing in de praktijk.** Niet definitief zolang de open visuele keuzes (§6) niet getoetst zijn.
+> Eén gids voor HTML, PDF, PowerPoint en Word. Stand: 19 december 2026, zevende versie (kwaliteitsrapportage met een kort overzicht vooraf, een vaste titel en een zevende onderdeel, toezeggingen, §5; geen mengvorm met de huisstijl van de opdrachtgever, leidende principes en §0; Paul Hand alleen op verzoek, §1.8; daarvoor 13 november: logo zonder tagline in alle uitingen, §1.2; raster met fade op koningsblauw voor het HTML-titelblok, openingsdia, scheidingsdia en omslag, §1.6 en B.9; daarvoor 4 november: tegels en fotolijstjes, §1.8; geen vervaagde schaduw in print en PDF, §2.8) — **concept, bevroren voor toetsing in de praktijk.** Niet definitief zolang de open visuele keuzes (§6) niet getoetst zijn.
 >
 > Vier documenten, elk met een eigen functie; ze herhalen elkaars inhoud niet:
 > - **Deze huisstijlgids:** de geldende regels en ontwerpprincipes. De normatieve bron.
@@ -62,6 +62,8 @@ Dit is een ontwerpprincipe, geen stappenplan. Een uiting zonder patroon kan voll
 
 Het doel is consistentie, niet uniformiteit.
 
+**Onze huisstijl of die van de opdrachtgever, niet een mengvorm (besluit Paul, 19 december 2026).** Een uiting in DBF-opbouw (titelblok, kaarten, auteursrechtregel) houdt de identiteitskleuren uit §1.1 A. Wil je de opdrachtgever zichtbaar maken, gebruik dan de co-brandingbalk (§2.4). Moet het er helemaal uitzien als de opdrachtgever, maak het dan in diens huisstijl, zonder DBF-titelblok en zonder DBF-auteursrechtregel. Het is geen harde grens, maar wie toch mengt, doet dat bewust en meldt het (§0, §5).
+
 ---
 
 ## 0. Werkafspraak: eerst het formaat vaststellen
@@ -72,6 +74,7 @@ Het doel is consistentie, niet uniformiteit.
 - Wordt PDF gekozen: vraag direct mee of de PDF moet uitgaan van de **Word-opmaak** (drukwerk, offerte/rapport) of van een **HTML-export**. Er is nog geen aparte PDF-gids (zie §6, open punten).
 - Een aangeleverd bronbestand (.dotx, .potx, .docx) dat bewerkt moet worden, bepaalt zelf het formaat. Dan niet vragen.
 - **Bij HTML vraagt Claude in dezelfde vraagronde ook twee dingen** (kort, met keuzeknoppen waar dat kan): (1) moet het logo van de opdrachtgever erin? Zo ja: vraag het logobestand (liefst PNG met transparante achtergrond of SVG); dan wordt het titelblok de co-brandingvariant (§2.4). (2) Is het document vertrouwelijk? Zo ja: voor welke kring; dan komt de vertrouwelijkheidsregel erin (§2.4). Beide zijn optioneel; zonder antwoord geldt: geen klantlogo, niet vertrouwelijk.
+- **Huisstijl van de opdrachtgever?** Vraagt de opdracht om de kleuren of de huisstijl van de opdrachtgever, of bevat een aangeleverd bestand DBF-opbouw met andere kleuren? Meld dan in één zin dat dit oneigenlijk gebruik van de DBF-huisstijl is, en bied twee wegen aan: (a) DBF-huisstijl met co-brandingbalk (§2.4), of (b) volledig in de huisstijl van de opdrachtgever, op basis van eerdere uitingen voor die opdrachtgever of een snelle scan van diens website en recente documenten die online staan. Bouw pas na de keuze.
 - Na de keuze geldt: §1 (gedeeld fundament) **plus** het hoofdstuk van het gekozen formaat (§2 HTML, §3 PowerPoint, §4 Word).
 
 **Werkwijze bij elk nieuw documenttype:** eerst het aangeleverde bronbestand technisch valideren, dan de stijlwaarden er exact uit halen, pas dan bouwen. Nooit waarden verzinnen op gevoel. Wordt een fout gevonden en hersteld, dan wordt de oorzaak en de regel in dezelfde handeling in deze gids vastgelegd.
@@ -201,7 +204,7 @@ Vectorpunten (viewBox `0 0 924 1316`): `296.7,118 461.2,653 296.7,1188 348.4,118
 
 Gebruik alleen fontgewichten die beschikbaar of ingesloten zijn; anders bootst de applicatie ze lelijk na.
 
-**Uitzondering: handschrift in een tegel.** Een uitspraak van een mens in een tegel staat in een handschrift uit de vaste set van §1.8. Nergens anders.
+**Uitzondering: handschrift in een tegel.** Handschrift alleen in een tegel (uitspraak van een mens), uit de vaste set van §1.8, of in Paul Hand als Paul daar uitdrukkelijk om vraagt (§1.8). Nergens anders.
 
 ### 1.5 Afbeeldingen en hergebruik
 
@@ -290,7 +293,7 @@ Besluit Paul, 4 november 2026. **Tegels zijn voor wat mensen zeggen, lijstjes vo
 - Los gelegd, gedraaid tussen −3° en +3°: niet op één lijn, niet overlappend, geen tekst afdekkend. Geen strakke tegelwand.
 - Schaduw: een harde schaduw (5px 7px, koningsblauw 12%) plus een zachte (10px 16px 26px, koningsblauw 20%). In print en PDF alleen de harde schaduw (1,3 mm 1,9 mm, koningsblauw 14%), zonder vervaging (§2.8).
 
-**Handschriften (vaste set).** Alle vier vrij voor zakelijk gebruik (Open Font License of Apache).
+**Handschriften (vaste set).** Playwrite NL, Caveat, Neucha en Homemade Apple zijn vrij voor zakelijk gebruik (Open Font License of Apache). Paul Hand is het eigen handschrift van Paul.
 
 | Font | Gewicht | Gebruik |
 |---|---|---|
@@ -298,9 +301,15 @@ Besluit Paul, 4 november 2026. **Tegels zijn voor wat mensen zeggen, lijstjes vo
 | Caveat | 500 | Losser; groot zetten (±1,7rem) |
 | Neucha | 400 | Rustig en goed leesbaar |
 | Homemade Apple | 400 | Alleen korte uitspraken; het minst leesbaar |
+| Paul Hand | 400 | Het eigen handschrift van Paul. Geen standaard: alleen als Paul er uitdrukkelijk om vraagt |
 
 - **Dezelfde spreker houdt binnen één document dezelfde hand.** Dat gaat voor de tweede regel: twee tegels naast elkaar hebben niet dezelfde hand.
 - Niet gebruiken: Brittany Signature (alleen persoonlijk gebruik zonder gekochte licentie). Niet in de set: Kalam (te rond), Petit Formal Script en Pinyon Script (deftig, trager leesbaar).
+
+**Paul Hand (besluit Paul, 19 december 2026).** Wordt nooit uit eigen beweging gekozen, niet in een tegel en nergens anders. Alleen als Paul er uitdrukkelijk om vraagt; anders lijkt het alsof hij iets heeft geschreven wat hij niet schreef. Waar hij het vraagt, gelden de regels van die plek (bij een tegel: deze paragraaf).
+- **Tekenset.** Paul Hand kent `a–z`, `A–Z`, cijfers, gangbare leestekens, `€`, `@`, de accenten á à é è ë ï ö ó ò ü ú en een eigen ij en IJ (ligatuur, met streep). Niet aanwezig: gekrulde aanhalingstekens (‘ ’ “ ”), het gedachtestreepje (–, —), `%`, `+`, `=`, `#`, `*`, haakjes `[ ]` en accenten als ç, ê, ô. Gebruik in Paul Hand rechte aanhalingstekens en een gewoon streepje, of herschrijf. Een ontbrekend teken valt terug op een ander lettertype en verraadt zich direct.
+- **Bestanden.** `DBF_PaulHand-Regular.woff2` (HTML), `.ttf` (Word, PowerPoint), `.otf` (Canva, Mac, Adobe). In Office de ligaturen op "Alleen standaard" zetten, anders verschijnt de ij niet als één teken.
+- **Maat in een tegel:** nog vast te stellen bij de eerste tegel (in `cqi`, gemeten zoals de andere handen, §6).
 
 **Hoekmotieven (vaste set).** A kwartrozet, D blauwe hoek, F kader, G kader met boog, H kader met chevron, I ruit, J stralen, K kader met ruitje. De vormen staan als SVG-symbool in `DBF_voorbeeld_nostalgie.html`; overnemen, niet natekenen. Per tegel vrij te kiezen.
 
@@ -355,7 +364,7 @@ Praktische manier om aan de woff2-bestanden te komen: de npm-pakketten `@fontsou
 
 Dit voegt ca. 150–250 KB toe — acceptabel, en de enige manier om te garanderen dat het document er bij de ontvanger hetzelfde uitziet, ook offline.
 
-Gebruikt het document tegels (§1.8), sluit dan ook de gebruikte handschriften in (`@fontsource/playwrite-nl`, `caveat`, `neucha`, `homemade-apple`), alleen de gewichten uit §1.8.
+Gebruikt het document tegels (§1.8), sluit dan ook de gebruikte handschriften in (`@fontsource/playwrite-nl`, `caveat`, `neucha`, `homemade-apple`), alleen de gewichten uit §1.8. Paul Hand (alleen op verzoek) komt niet van fontsource maar uit de repository: `DBF_PaulHand-Regular.woff2`.
 
 Gebruik alleen fontgewichten die je ook embedt. `font-weight:600` op Merriweather bijvoorbeeld wordt niet meegeleverd — de browser bootst dat dan lelijk na.
 
@@ -644,6 +653,8 @@ De tekst in het titelblok moet precies boven de tekst in de body staan.
 - [ ] Eén zelfstandig bestand, geen gebroken links of ontbrekende assets
 - [ ] Elke tegel gemeten: breedte gelijk aan hoogte, uitspraak loopt over meerdere regels en valt nergens weg, kaderlijnen ononderbroken (§1.8)
 - [ ] Tegels en lijstjes volgens §1.8: tegel alleen voor een uitspraak van een mens, afzender de rol tenzij persona of bewust met naam, handschrift en hoekmotief uit de vaste set, hooguit vier tegels per pagina, niets overlapt
+- [ ] Paul Hand alleen als Paul er uitdrukkelijk om vroeg; geen ontbrekende tekens (§1.8)
+- [ ] Geen kleuren of huisstijl van de opdrachtgever in DBF-opbouw; anders gemeld (§0)
 - [ ] Printregel aanwezig: geen vervaagde schaduw of filter in print en PDF (§2.8); afgedrukte PDF gecontroleerd op grijze blokken
 - [ ] Daadwerkelijk gerenderd bekeken — geen code-only review
 
@@ -755,6 +766,8 @@ Procedure:
 2. Elk TTF-bestand omzetten naar EOT (versie 0x00020001, ongecomprimeerd, met familie-, stijl-, versie- en volledige naam in de kop) en opslaan als `ppt/fonts/fontN.fntdata`. Het volledige lettertype blijft intact; niet herschrijven of tabellen weglaten.
 3. Per familie één `<p:embeddedFont>` met `<p:regular>`, `<p:bold>` en `<p:italic>`, direct na `<p:notesSz/>`; `embedTrueTypeFonts="1"` op `<p:presentation>`; fontrelaties in `ppt/_rels/presentation.xml.rels`; `Default Extension="fntdata"` in `[Content_Types].xml`.
 4. **Controleer met een script:** de EOT-kop leesbaar, het lettertype erin te openen, en `validate.py` slaagt. Controleer daarna in echte PowerPoint (niet Keynote of Voorvertoning, die negeren ingesloten lettertypen).
+
+**Paul Hand (alleen op verzoek, §1.8):** insluiten als TTF (`DBF_PaulHand-Regular.ttf`, fsType 0, insluiten toegestaan), op dezelfde manier als hierboven; in Word via Bestand → Opties → Opslaan → "Lettertypen insluiten in het bestand". Ligaturen op "Alleen standaard". Nog niet getoetst op een andere computer (§6).
 
 ### 3.7 Chevron-bibliotheek — alle paletkleuren (ook bruikbaar in Word)
 
@@ -888,7 +901,7 @@ Rapport/boekje (Word) en memo (Word). Per type: eigen bronbestand aanleveren, te
 
 ## 5. Kwaliteitsrapportage bij elke oplevering
 
-Bij elke uiting die Claude maakt of inhoudelijk bewerkt (Word, PowerPoint, PDF, HTML en vergelijkbare formaten) hoort een aparte kwaliteitsrapportage in Markdown: `[documentnaam]_kwaliteitsrapportage.md`. Intern, niet voor de opdrachtgever en nooit in het einddocument. Bij een kleine correctie op een eerder opgeleverde uiting volstaat een korte aanvulling op de bestaande rapportage.
+Bij elke uiting die Claude maakt of inhoudelijk bewerkt (Word, PowerPoint, PDF, HTML en vergelijkbare formaten) hoort een aparte kwaliteitsrapportage in Markdown: `[documentnaam]_kwaliteitsrapportage.md`. Intern, niet voor de opdrachtgever en nooit in het einddocument. Bij een kleine correctie op een eerder opgeleverde uiting volstaat een korte aanvulling op de bestaande rapportage. De rapportage heeft als titel: *Wat zegt Karin ervan?*
 
 Claude heeft daarbij twee rollen: **maker** (zorgvuldig, creatief, trouw aan de huisstijl) en **kritische meelezer** (alert op inhoudelijke zwaktes, inconsistenties, onbedoelde overnames, privacyrisico's). De rapportage is een vast onderdeel van het werk, geen verantwoording achteraf.
 
@@ -899,15 +912,18 @@ Claude heeft daarbij twee rollen: **maker** (zorgvuldig, creatief, trouw aan de 
 
 Groen is geen garantie dat een document foutloos, juridisch juist of AVG-proof is. De status rust alleen op controles die echt zijn uitgevoerd.
 
-**Zes verplichte onderdelen:**
+**Kort** (besluit Paul, 19 december 2026). Direct onder de status de belangrijkste punten, hooguit vijf regels, kritieke punten eerst. Wie alleen dit leest, weet wat er moet gebeuren. Daarna de onderdelen, punt voor punt.
+
+**Zeven verplichte onderdelen:**
 1. **Vormkeuzes** — compositie, typografie, kleur, witruimte, hiërarchie, inzet of bewust weglaten van huisstijlelementen. Concreet: hoe heeft de inhoud de vorm bepaald?
 2. **Beeldmateriaal** — per beeld: wat, waar, waarom inhoudelijk en visueel, bron en rechten, onzekerheden. Of waarom bewust geen beeld.
-3. **Stijl- en spelspanningen** — tussen inhoud, huisstijl, medium en ontwerp. Onderscheid bewuste, gemotiveerde afwijkingen van onbedoelde inconsistenties. Een spanning hoeft niet altijd opgelost; soms moet ze alleen zichtbaar zijn.
+3. **Stijl- en spelspanningen** — tussen inhoud, huisstijl, medium en ontwerp. Onderscheid bewuste, gemotiveerde afwijkingen van onbedoelde inconsistenties. Een spanning hoeft niet altijd opgelost; soms moet ze alleen zichtbaar zijn. **Verplicht te controleren:** zijn de identiteitskleuren vervangen door kleuren van de opdrachtgever, of staan DBF-opbouw en een andere huisstijl door elkaar? Zo ja: altijd melden als **oneigenlijk gebruik van de DBF-huisstijl**, bovenaan bij Kort, status minstens 🟠, met de twee wegen uit §0.
 4. **Inhoud en opbouw** — logica, centrale boodschap, volgorde, ontbrekende redeneringen, tegenstrijdigheden, herhaling, onduidelijke formuleringen, toon, overtuigingskracht. Concrete verbeterpunten; de bedoeling van de auteur niet eigenmachtig veranderen. **Bij tegels (§1.8):** is elke uitspraak letterlijk? Een verzonnen of samengevatte uitspraak is altijd een aandachtspunt: benoem welke tegel het is en of de waarachtigheid op orde is.
 5. **Vreemde of onbedoeld overgenomen inhoud** — namen van andere opdrachtgevers, organisaties, projecten of personen; verkeerde plaatsen en data; achtergebleven kop- en voetteksten; verwijzingen naar andere trajecten; interne opmerkingen. Waar mogelijk ook sprekersnotities, opmerkingen, verborgen tekst en metadata. Aantoonbare fouten binnen de opdracht corrigeren en melden; twijfelgevallen voorleggen, nooit stilzwijgend verwijderen.
 6. **Privacy en vertrouwelijkheid** — persoons- en contactgegevens, cliënt-, leerling- of medewerkergegevens, medische en financiële gegevens, interne correspondentie, gegevens van andere opdrachtgevers, metadata. Onderscheid terecht opgenomen van mogelijk onbedoeld. Gevoelige gegevens niet letterlijk in de rapportage: benoem het soort risico en de plek. Bij twijfel markeren en menselijke beoordeling vragen. Bij een tegel met een echte naam: is dat een bewuste keuze, en weet de persoon het?
+7. **Toezeggingen namens De Betekenisfabriek** — elke afspraak, elk aanbod, elke tijdsinvestering of belofte in de uiting namens De Betekenisfabriek of een van haar adviseurs ("een half uur sparren", "we denken graag mee", "we sturen voor vrijdag"). Noem per toezegging de plek en of de opdracht erom vroeg. Een toezegging zonder opdracht wordt geschrapt en gemeld; twijfel wordt voorgelegd. Ook een toezegging die als afsluiting of beleefdheid bedoeld is, telt mee. Niets aangetroffen: "Geen toezeggingen aangetroffen."
 
-**Rapportageregels:** alle zes onderdelen verplicht; niets te melden is "Geen bijzonderheden aangetroffen." Verwijs naar pagina, dia of paragraaf. Onderscheid vastgestelde fouten, vermoedelijke problemen en aanbevelingen; kritieke bevindingen eerst. Vermeld uitgevoerde correcties en technische beperkingen van de controle (bijv. geen echte PowerPoint of Word beschikbaar). Claim geen controles die niet zijn gedaan. Compact, in verhouding tot het document.
+**Rapportageregels:** alle zeven onderdelen verplicht; niets te melden is "Geen bijzonderheden aangetroffen." Verwijs naar pagina, dia of paragraaf. Onderscheid vastgestelde fouten, vermoedelijke problemen en aanbevelingen; kritieke bevindingen eerst. Vermeld uitgevoerde correcties en technische beperkingen van de controle (bijv. geen echte PowerPoint of Word beschikbaar). Claim geen controles die niet zijn gedaan. Compact, in verhouding tot het document.
 
 ---
 
@@ -929,6 +945,7 @@ Groen is geen garantie dat een document foutloos, juridisch juist of AVG-proof i
 - **Eén grote chevron in elk formaat?** Vervallen op 13 november 2026: in PowerPoint en in het HTML-titelblok vervangen door het raster met fade (B.9).
 - **Tegels en lijstjes in PowerPoint en Word (§1.8):** de werkwijze met afbeeldingen nog toetsen in echte bestanden, op een andere computer. Playwrite NL wordt door Google als variabel font geleverd; Office sluit dat niet betrouwbaar in, dus een vaste TTF-versie nodig.
 - **Zilver in drukwerk:** het verloop van het fotolijstje met een proefdruk controleren; CMYK nog niet vastgesteld.
+- **Paul Hand:** maat in een tegel vaststellen bij de eerste tegel; insluiten in PowerPoint en Word toetsen op een andere computer (§1.8, §3.6).
 - **Handschriften Amatic SC en Beth Ellen:** genoemd, nog niet getoetst. Eerst op leesbaarheid bekijken voordat ze in de set komen.
 - **Kaartvorm buiten HTML:** §2.4 A geldt voor HTML. Nagaan of Word, PDF en PowerPoint dezelfde hoek- en randregel krijgen.
 - **Oudere voorbeeldbestanden:** `DBF_voorbeeld_html_cobranding.html` en `DBF_voorbeeld_signaalkleuren.html` hebben sinds 13 november het raster met fade, maar tonen nog kaarten met een grijze rand. Bij de eerstvolgende bewerking omzetten.
@@ -972,6 +989,7 @@ De logo's en beeldmerken staan als echte, transparante PNG's in de openbare GitH
 | `kleurenpalet.png` | Bron van het palet | §1.1 |
 | `DBF_algemene_voorwaarden.md` | Algemene voorwaarden | §4.1 |
 | `DBF_schrijfstijl.md` | Schrijfstijl: hoe we klinken (concept, in proef) | Wegwijzer |
+| `DBF_PaulHand-Regular.woff2`, `.ttf`, `.otf` | Paul Hand, eigen handschrift van Paul; alleen op zijn verzoek (HTML: woff2; Office: ttf; Canva, Mac en Adobe: otf) | §1.8 |
 | `DBF_ontwikkellogboek.md` | Ontwikkelgeschiedenis | — |
 | Beeldbank | Historische foto's, portretten, teambeelden | Bijlage C |
 
